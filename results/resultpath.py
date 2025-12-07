@@ -1,0 +1,1 @@
+result_dir = "/home/zhangchaoke/PythonProject/MESDCH/results"
